@@ -136,7 +136,3 @@ Your question, column names and computed results are sent to Groq. Results can i
 - Add monthly and weekly aggregation for trends
 - Add filters and row counts
 - Add tests with known answers
-
-## Acknowledgement
-
-Based on Aman Kharwal's tutorial, "Build an AI Data Analyst That Turns CSV Files into Insights". This version uses the Groq API in place of a local Ollama model.

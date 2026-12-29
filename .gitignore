@@ -1,0 +1,9 @@
+.env
+.streamlit/secrets.toml
+.venv/
+.deepeval/
+__pycache__/
+main.py
+pyproject.toml
+uv.lock
+.python-version
